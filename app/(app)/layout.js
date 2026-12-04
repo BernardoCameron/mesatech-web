@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { ClipboardList, Inbox, LogOut, Plus, Tag } from "lucide-react";
+import { ClipboardList, Flag, Inbox, LogOut, Plus, Tag } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { MODO_ENTRA } from "@/lib/entra";
 import { useSesion } from "@/components/sesion-provider";
@@ -16,6 +16,7 @@ const MENU = [
   { href: "/mis-solicitudes", texto: "Mis solicitudes", Icono: ClipboardList, roles: TODOS },
   { href: "/solicitudes", texto: "Todas las solicitudes", Icono: Inbox, roles: ["Operador", "Administrador"] },
   { href: "/categorias", texto: "Categorías", Icono: Tag, roles: ["Administrador"] },
+  { href: "/prioridades", texto: "Prioridades", Icono: Flag, roles: ["Administrador"] },
 ];
 
 // Barra lateral y proteccion de rutas (solo en el front; el BFF vuelve a validar el rol)
